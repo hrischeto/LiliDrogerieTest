@@ -1,0 +1,79 @@
+{
+  "id": "9f12f994-1443-4c04-8d90-573a34150fbf",
+  "version": "2.0",
+  "name": "LiliDrogerie",
+  "url": "https://lillydrogerie.bg/?gad_source=1&gad_campaignid=14990308058&gclid=EAIaIQobChMIvrfYjpTvkQMVrw-iAx2uczQ9EAAYASAAEgJEAvD_BwE",
+  "tests": [{
+    "id": "25a9d816-bd9f-4ceb-8827-cd5c28343be6",
+    "name": "GoToLogin",
+    "commands": [{
+      "id": "99dac983-0c84-4108-8b5a-5db58b91bf4b",
+      "comment": "",
+      "command": "open",
+      "target": "https://lillydrogerie.bg/?gad_source=1&gad_campaignid=14990308058&gclid=EAIaIQobChMIvrfYjpTvkQMVrw-iAx2uczQ9EAAYASAAEgJEAvD_BwE",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e840b80c-0750-4b7d-b94b-cea7c7b34c76",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x750",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0ee8e827-722d-480b-b684-0176ab1ddc0f",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.left-4 > svg",
+      "targets": [
+        ["css=.left-4 > svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "bfe7f384-3724-4163-b62a-b77a7e93d1a5",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.left-4 > svg",
+      "targets": [
+        ["css=.left-4 > svg", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5f0dfbf2-54c1-435d-92b0-5310e58f3ac8",
+      "comment": "",
+      "command": "click",
+      "target": "css=#customer-menu path",
+      "targets": [
+        ["css=#customer-menu path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "14563711-1fdd-4698-878d-802b7cf66811",
+      "comment": "",
+      "command": "click",
+      "target": "id=customer.header.sign.in.link",
+      "targets": [
+        ["id=customer.header.sign.in.link", "id"],
+        ["linkText=Вход", "linkText"],
+        ["css=#customer\\.header\\.sign\\.in\\.link", "css:finder"],
+        ["xpath=//a[contains(text(),'Вход')]", "xpath:link"],
+        ["xpath=//a[@id='customer.header.sign.in.link']", "xpath:attributes"],
+        ["xpath=//div[@id='header']/div[2]/div[3]/div/nav/div/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, 'https://lillydrogerie.bg/customer/account/index/')]", "xpath:href"],
+        ["xpath=//nav/div/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Вход')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "b1053688-641e-4bd2-b54b-37e59f297200",
+    "name": "Login",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://lillydrogerie.bg/?gad_source=1&gad_campaignid=14990308058&gclid=EAIaIQobChMIvrfYjpTvkQMVrw-iAx2uczQ9EAAYASAAEgJEAvD_BwE"],
+  "plugins": []
+}
