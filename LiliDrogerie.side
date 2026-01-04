@@ -65,6 +65,73 @@
       ],
       "value": ""
     }]
+  }, {
+    "id": "e8c042f6-e620-405a-b096-dc692f81107c",
+    "name": "searchExistingProduct",
+    "commands": [{
+      "id": "9647e8bd-07d5-421c-b3e9-b7827767f251",
+      "comment": "",
+      "command": "open",
+      "target": "https://lillydrogerie.bg/?gad_source=1&gad_campaignid=14990308058&gclid=EAIaIQobChMIvrfYjpTvkQMVrw-iAx2uczQ9EAAYASAAEgJEAvD_BwE",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "40d8dd08-4911-4848-a764-e886af528b33",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1280x752",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "bd4c2ce8-4448-47d9-a502-54cf194fa324",
+      "comment": "",
+      "command": "click",
+      "target": "id=search",
+      "targets": [
+        ["id=search", "id"],
+        ["name=q", "name"],
+        ["css=#search", "css:finder"],
+        ["xpath=//input[@id='search']", "xpath:attributes"],
+        ["xpath=//form[@id='search_mini_form']/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1690443f-9c16-4202-bc42-3d8c6fa70877",
+      "comment": "",
+      "command": "type",
+      "target": "id=search",
+      "targets": [
+        ["id=search", "id"],
+        ["name=q", "name"],
+        ["css=#search", "css:finder"],
+        ["xpath=//input[@id='search']", "xpath:attributes"],
+        ["xpath=//form[@id='search_mini_form']/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "jimmi choo"
+    }, {
+      "id": "9303fc8e-6572-4131-850c-57f4a345a283",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "id=search",
+      "targets": [
+        ["id=search", "id"],
+        ["name=q", "name"],
+        ["css=#search", "css:finder"],
+        ["xpath=//input[@id='search']", "xpath:attributes"],
+        ["xpath=//form[@id='search_mini_form']/div/input", "xpath:idRelative"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "6dd56c8f-296e-45a5-8695-8050d554d361",
+      "comment": "",
+      "command": "runScript",
+      "target": "window.scrollTo(0,65.33333587646484)",
+      "targets": [],
+      "value": ""
+    }]
   }],
   "suites": [{
     "id": "b1053688-641e-4bd2-b54b-37e59f297200",
